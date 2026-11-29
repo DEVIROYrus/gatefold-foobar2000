@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="../../releases/latest"><img src="https://img.shields.io/badge/версия-2.0-e5484d?style=flat-square" alt="Версия 2.0"></a>
+  <a href="../../releases"><img src="https://img.shields.io/github/downloads/DEVIROYrus/gatefold-foobar2000/total?style=flat-square&color=7c5cff&label=загрузки" alt="Загрузки"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3b82f6?style=flat-square" alt="Windows 10 и 11">
   <img src="https://img.shields.io/badge/foobar2000-2.x%20x64-8b5cf6?style=flat-square" alt="foobar2000 2.x, 64 бита">
   <img src="https://img.shields.io/badge/цена-бесплатно-22c55e?style=flat-square" alt="Бесплатно">
