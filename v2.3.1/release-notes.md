@@ -31,8 +31,8 @@ The installer is not code-signed yet: if SmartScreen warns, **More info → Run 
 
 ```
 7916b4a72974568b7d41a9b1fc60a04591073f32df38e1e83c39aaafb398f914  Gatefold-Setup-2.3.1.exe
-450d8ddbc899a13f6c43cc9fd757808732ff66dc9cad85cb3137cb5564fe3946  foo_gatefold-2.3.1.fb2k-component
-aa1c9d5867098c84fcdd62762538111528d88b6a5e3f37509f46b766fff39d2b  gatefold-theme-2.3.1.zip
+28b2a62cafb2911e738c04e9837a97ac16b1a1da4a83855ca76ae42ef7127b6c  foo_gatefold-2.3.1.fb2k-component
+bf9b6f0f975e1d94502a9d35f1e02ba1473858864ee05b87db34ff28a3f8a8ce  gatefold-theme-2.3.1.zip
 ```
 
-<!-- gatefold:build=20261129173150-598dbab819e3 -->
+<!-- gatefold:build=20261129183648-afd9c946d712 -->
