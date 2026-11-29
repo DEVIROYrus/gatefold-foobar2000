@@ -34,11 +34,22 @@ export async function call(method, params) {
   if (!native) return { success: false, code: 'NO_BRIDGE', error: 'fb2k bridge not available' };
   try {
     const r = await native.invoke(method, params || {});
-    return r == null ? { success: true } : r;
+    const out = r == null ? { success: true } : r;
+    /* playlist.playTrack is the one call that starts playback in a known playlist, and the interface
+       often needs to know that before the host does (its "playing playlist" flag catches up a moment
+       later): one hook instead of every caller remembering to say so. */
+    if (playStartedHook && out.success !== false && method === 'playlist.playTrack' && params && params.playlistGuid) {
+      try { playStartedHook(params.playlistGuid); } catch (e) { console.error('[Gatefold] play hook', e); }
+    }
+    return out;
   } catch (e) {
     return { success: false, code: 'EXCEPTION', error: String((e && e.message) || e) };
   }
 }
+
+let playStartedHook = null;
+/** Follow "playback was just started in this playlist" without touching every call site. */
+export function onPlayStarted(fn) { playStartedHook = fn; }
 
 function subscribeNative(event) {
   if (!native || nativeSubscribed.has(event)) return;

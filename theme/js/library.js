@@ -5,7 +5,7 @@
  * Virtualisation keeps the DOM at ~40–80 nodes regardless of list size, so a
  * 50 000-track playlist scrolls exactly like a 50-track one.
  */
-import { call, on, ok, normTrack, esc, fmtTime, fmtDuration, plural, debounce, settle, log, sleep, artUrl, albumKeyOf, viewPath, dirOfTrack, explorerPath } from './bridge.js';
+import { call, on, onPlayStarted, ok, normTrack, esc, fmtTime, fmtDuration, plural, debounce, settle, log, sleep, artUrl, albumKeyOf, viewPath, dirOfTrack, explorerPath } from './bridge.js';
 import { settings, setSetting } from './settings.js';
 import { router, onRoute, $, h, icon, toast, placeholder, popupMenu, backButton } from './ui.js';
 import { idle, slot, spent } from './sched.js';
@@ -1704,12 +1704,16 @@ export async function renderPlaylists() {
   const list = (ok(r) && r.playlists) || [];
   const box = $('playlists');
   box.innerHTML = '';
+  const playingNow = playingFrom(list);      // before the «Liked» row is spliced out of the list
   // «Понравившиеся» is pinned first, with a heart; shown even before the first like
   const li = list.findIndex((p) => Likes.isLikedName(p.name));
   const liked = li >= 0 ? list.splice(li, 1)[0] : null;
   {
-    const el = h(`<button class="nav-item pl-item pl-liked" title="${$t('Понравившиеся')}">${icon('heart-f')}<span class="name">${$t('Понравившиеся')}</span>${liked && liked.isPlaying ? '<span class="eq"><i></i><i></i><i></i></span>' : `<b class="badge">${liked ? liked.trackCount : ''}</b>`}</button>`);
+    const likedPlaying = !!liked && !!playingNow && String(liked.guid) === playingNow;
+    const el = h(`<button class="nav-item pl-item pl-liked" title="${$t('Понравившиеся')}">${icon('heart-f')}<span class="name">${$t('Понравившиеся')}</span>${likedPlaying ? '<span class="eq"><i></i><i></i><i></i></span>' : `<b class="badge">${liked ? liked.trackCount : ''}</b>`}</button>`);
     if (liked) el.dataset.guid = liked.guid;
+    el.dataset.count = String(liked ? liked.trackCount : '');
+    el.dataset.mark = likedPlaying ? 'eq' : 'count';
     if (router.current === 'playlist' && liked && PL.guid === liked.guid) el.classList.add('active');
     el.onclick = async () => {
       const g = liked ? liked.guid : await Likes.ensure();
@@ -1720,9 +1724,12 @@ export async function renderPlaylists() {
     box.appendChild(el);
   }
   for (const p of list) {
-    const el = h(`<button class="nav-item pl-item" title="${esc(p.name)} · ${p.trackCount}">${icon(p.isAutoplaylist ? 'sparkle' : 'list')}<span class="name"></span>${p.isPlaying ? '<span class="eq"><i></i><i></i><i></i></span>' : `<b class="badge">${p.trackCount}</b>`}</button>`);
+    const pPlaying = !!playingNow && String(p.guid) === playingNow;
+    const el = h(`<button class="nav-item pl-item" title="${esc(p.name)} · ${p.trackCount}">${icon(p.isAutoplaylist ? 'sparkle' : 'list')}<span class="name"></span>${pPlaying ? '<span class="eq"><i></i><i></i><i></i></span>' : `<b class="badge">${p.trackCount}</b>`}</button>`);
     el.querySelector('.name').textContent = p.name;
     el.dataset.guid = p.guid;
+    el.dataset.count = String(p.trackCount ?? '');
+    el.dataset.mark = pPlaying ? 'eq' : 'count';
     if (router.current === 'playlist' && PL.guid === p.guid) el.classList.add('active');
     el.onclick = () => { call('playlist.setActive', { playlistGuid: p.guid }); router.go('playlist', p.guid); };
     sideDraggable(el, p.guid);
@@ -1737,6 +1744,61 @@ export async function renderPlaylists() {
     box.appendChild(el);
   }
 }
+/* The trailing icon of a sidebar playlist row: the playing glyph, or the track count. */
+function plMarker(el, playing, count) {
+  const want = playing ? 'eq' : 'count';
+  if (el.dataset.mark === want) return;
+  el.dataset.mark = want;
+  const next = playing ? h('<span class="eq"><i></i><i></i><i></i></span>') : h(`<b class="badge">${esc(count)}</b>`);
+  const cur = el.querySelector('.eq, .badge');
+  if (cur) cur.replaceWith(next); else el.appendChild(next);
+}
+
+/* Which playlist playback runs from. The host's isPlaying flag cannot be re-read for this: after playback
+   has been started somewhere else it still names the playlist that played before, so trusting it late
+   moved the glyph back a few seconds after it had already been right. Keep the value ourselves instead:
+   every playback start goes through playlist.playTrack (see onPlayStarted), and the host is only asked
+   once, for the starting value, when playback was started before this window existed. */
+let playingGuid = '';
+let playingKnown = false;   // '' alone cannot tell "nothing playing" from "not asked yet"
+
+/** Paint the glyph on `guid` right away: playback was started there. */
+export function markPlayingPlaylist(guid) {
+  playingGuid = String(guid || '');
+  playingKnown = true;
+  paintPlaying(playingGuid);
+}
+
+function paintPlaying(guid) {
+  const box = $('playlists');
+  if (!box) return;
+  for (const el of box.children) {
+    if (el.dataset.guid) plMarker(el, el.dataset.guid === guid, el.dataset.count || '');
+  }
+}
+
+/** The playlist to mark: ours once known, the host's flag only as a starting value. */
+function playingFrom(list) {
+  if (!playingKnown) {
+    const host = (list || []).find((x) => x.isPlaying);
+    playingGuid = host ? String(host.guid || '') : '';
+    playingKnown = true;
+  }
+  return playingGuid;
+}
+
+/* A track change or a stop with no playlist event behind it: repaint from what we already know. */
+const reflectSoon = debounce(() => paintPlaying(playingGuid), 120);
+['playback:trackChanged', 'playback:stopped', 'playback:stateChanged'].forEach((ev) => on(ev, (d) => {
+  /* a real stop (not the "another track is starting" transition): no playlist is playing any more */
+  if (ev === 'playback:stopped' && !/another|starting/i.test(String((d && d.reason) || ''))) {
+    playingGuid = '';
+    playingKnown = true;
+  }
+  reflectSoon();
+}));
+onPlayStarted(markPlayingPlaylist);
+
 /* drag a playlist up or down the sidebar to reorder foobar2000's playlist list */
 addEventListener('gatefold:input-reset', () => { if (!sideDrag) return; sideDrag = null; document.body.classList.remove('side-dragging'); $('playlists').querySelectorAll('.pl-moving, .drop-above, .drop-below').forEach((x) => x.classList.remove('pl-moving', 'drop-above', 'drop-below')); });
 let sideDrag = null;
