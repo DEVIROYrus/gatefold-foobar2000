@@ -2,6 +2,14 @@
 
 All notable changes are listed here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [2.4.3]
+
+### Added
+- Updates inside Gatefold update the component too.
+
+### Fixed
+- Various bug fixes.
+
 ## [2.4.2]
 
 ### Added
