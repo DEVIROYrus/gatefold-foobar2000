@@ -27,9 +27,9 @@ The installer is not code-signed yet: if SmartScreen warns, **More info → Run 
 ### SHA-256
 
 ```
-3abcbec501e878b3ff6a88cb30692c2518fd2f74ff1da55769ee99de7ad7da1c  Gatefold-Setup-2.4.2.exe
-ed16264a70a1882c6a1c96b39b7b436563eaa05182f419a0860be60d62017279  foo_gatefold-2.4.2.fb2k-component
-9ea457b2e2bfb00e31896e85ae1a364d8442ff6bdcc896b26e828f30f94b1ae4  gatefold-theme-2.4.2.zip
+3c0e0aa120b4df3f604556a5779f12665556a77b9a398c39431961af465f6009  Gatefold-Setup-2.4.2.exe
+8da7a97f6e0064119303bb8bc1d1d5d5e89a504e6fa6a104dacfbf7bdd0ea2e2  foo_gatefold-2.4.2.fb2k-component
+ff8c6a9ffc8181322905cfab5088b0e9912e904200de95ddf2b46ddb128e4616  gatefold-theme-2.4.2.zip
 ```
 
-<!-- gatefold:build=20261203123927-fe6df5298d68 -->
+<!-- gatefold:build=20261203130118-ada43b8b674f -->
