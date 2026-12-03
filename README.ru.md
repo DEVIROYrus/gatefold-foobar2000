@@ -7,16 +7,16 @@
 <p align="center">Современный полнофункциональный интерфейс для foobar2000, который принимает цвета играющего альбома.</p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="https://img.shields.io/badge/версия-2.0-e5484d?style=flat-square" alt="Версия 2.0"></a>
+  <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/DEVIROYrus/gatefold-foobar2000?style=flat-square&color=e5484d&label=версия" alt="Последняя версия"></a>
   <a href="../../releases"><img src="https://img.shields.io/github/downloads/DEVIROYrus/gatefold-foobar2000/total?style=flat-square&color=7c5cff&label=загрузки" alt="Загрузки"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3b82f6?style=flat-square" alt="Windows 10 и 11">
   <img src="https://img.shields.io/badge/foobar2000-2.x%20x64-8b5cf6?style=flat-square" alt="foobar2000 2.x, 64 бита">
   <img src="https://img.shields.io/badge/цена-бесплатно-22c55e?style=flat-square" alt="Бесплатно">
-  <img src="https://img.shields.io/badge/языки-RU%20%C2%B7%20EN%20%C2%B7%20DE%20%C2%B7%20ES%20%C2%B7%20ZH-64748b?style=flat-square" alt="Русский, английский, немецкий, испанский, китайский">
+  <img src="https://img.shields.io/badge/языки-RU%20%C2%B7%20EN%20%C2%B7%20DE%20%C2%B7%20ES%20%C2%B7%20FR%20%C2%B7%20ZH-64748b?style=flat-square" alt="Русский, английский, немецкий, испанский, французский, китайский">
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="https://img.shields.io/badge/Скачать%20для%20Windows-Gatefold%202.0-e5484d?style=for-the-badge&logo=windows&logoColor=white" alt="Скачать Gatefold для Windows" height="40"></a>
+  <a href="../../releases/latest"><img src="https://img.shields.io/badge/Скачать%20для%20Windows-Gatefold-e5484d?style=for-the-badge&logo=windows&logoColor=white" alt="Скачать Gatefold для Windows" height="40"></a>
 </p>
 
 <p align="center">
@@ -134,7 +134,7 @@
 <details>
 <summary><b>Лицензия</b></summary>
 
-Gatefold 2.0 можно бесплатно использовать дома и на работе по [лицензионному соглашению Gatefold](EULA.ru.md) (основной текст — [на английском](EULA.md)). Официальный пакет можно свободно передавать как есть. Исходный код Gatefold 1.x в этом репозитории остаётся под [лицензией MIT](LICENSE). Сторонние компоненты — под своими лицензиями ([THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)).
+Gatefold 2 можно бесплатно использовать дома и на работе по [лицензионному соглашению Gatefold](EULA.ru.md) (основной текст — [на английском](EULA.md)). Официальный пакет можно свободно передавать как есть. Исходный код Gatefold 1.x (теги `v1.*` этого репозитория) остаётся под [лицензией MIT](LICENSE). Сторонние компоненты — под своими лицензиями ([THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)).
 
 foobar2000 — бесплатная программа Петра Павловского. Gatefold — независимый проект, не связанный с foobar2000. Обложки альбомов на снимках принадлежат их правообладателям.
 

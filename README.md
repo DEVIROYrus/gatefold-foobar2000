@@ -7,16 +7,16 @@
 <p align="center">A modern, full-featured interface for foobar2000 that takes on the colours of the album you're playing.</p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="https://img.shields.io/badge/version-2.0-e5484d?style=flat-square" alt="Version 2.0"></a>
+  <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/DEVIROYrus/gatefold-foobar2000?style=flat-square&color=e5484d&label=version" alt="Latest version"></a>
   <a href="../../releases"><img src="https://img.shields.io/github/downloads/DEVIROYrus/gatefold-foobar2000/total?style=flat-square&color=7c5cff&label=downloads" alt="Downloads"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3b82f6?style=flat-square" alt="Windows 10 and 11">
   <img src="https://img.shields.io/badge/foobar2000-2.x%20x64-8b5cf6?style=flat-square" alt="foobar2000 2.x, 64-bit">
   <img src="https://img.shields.io/badge/price-free-22c55e?style=flat-square" alt="Free">
-  <img src="https://img.shields.io/badge/languages-EN%20%C2%B7%20RU%20%C2%B7%20DE%20%C2%B7%20ES%20%C2%B7%20ZH-64748b?style=flat-square" alt="English, Russian, German, Spanish, Chinese">
+  <img src="https://img.shields.io/badge/languages-EN%20%C2%B7%20RU%20%C2%B7%20DE%20%C2%B7%20ES%20%C2%B7%20FR%20%C2%B7%20ZH-64748b?style=flat-square" alt="English, Russian, German, Spanish, French, Chinese">
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="https://img.shields.io/badge/Download%20for%20Windows-Gatefold%202.0-e5484d?style=for-the-badge&logo=windows&logoColor=white" alt="Download Gatefold for Windows" height="40"></a>
+  <a href="../../releases/latest"><img src="https://img.shields.io/badge/Download%20for%20Windows-Gatefold-e5484d?style=for-the-badge&logo=windows&logoColor=white" alt="Download Gatefold for Windows" height="40"></a>
 </p>
 
 <p align="center">
@@ -134,7 +134,7 @@ In lists: Shift/Ctrl+click, Ctrl+A, Delete, Ctrl+Z / Ctrl+Y, Alt+↑/↓, Enter,
 <details>
 <summary><b>License</b></summary>
 
-Gatefold 2.0 is free to use, at home or at work, under the [Gatefold License Agreement](EULA.md) ([in Russian](EULA.ru.md)). Feel free to share the official package as it is. The Gatefold 1.x source in this repository remains under the [MIT License](LICENSE). Third-party components keep their own licenses ([THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)).
+Gatefold 2 is free to use, at home or at work, under the [Gatefold License Agreement](EULA.md) ([in Russian](EULA.ru.md)). Feel free to share the official package as it is. The Gatefold 1.x source (the `v1.*` tags of this repository) remains under the [MIT License](LICENSE). Third-party components keep their own licenses ([THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)).
 
 foobar2000 is freeware by Peter Pawłowski. Gatefold is an independent project, not affiliated with foobar2000. Album covers in the screenshots belong to their respective owners.
 

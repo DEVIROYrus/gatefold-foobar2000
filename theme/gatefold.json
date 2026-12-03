@@ -1,5 +1,0 @@
-{
-  "name": "Gatefold",
-  "version": "1.4.6",
-  "requires": { "foo_ui_webview2": "2.0.0" }
-}

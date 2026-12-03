@@ -2,7 +2,185 @@
 
 All notable changes are listed here. Versions follow [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+## [2.4.1]
+
+### Added
+- Playing song highlighted on the album page.
+- Pause sign beside a paused song.
+
+### Changed
+- Artists and other screens open at once after a start.
+
+### Fixed
+- Various bug fixes.
+
+## [2.4.0]
+
+### Added
+- Everyone in the library on the Artists page, not only album artists.
+- Other spellings of a merged artist on their page.
+- Albums the artist appears on, with a count.
+- Full release dates.
+- Merged artists list in Settings.
+- Option to turn autotagging off.
+- Choice of order for "Play all".
+- Option for a square cover on the album page.
+
+### Changed
+- Albums sort by release day.
+- Search returns every song of an artist.
+- Non-square covers fit a square everywhere.
+- Mini player controls scale with the window.
+
+### Fixed
+- Various bug fixes.
+
+## [2.3.1]
+
+### Added
+- Artists: select several (Ctrl+click) and merge them into one.
+- Settings → General → Background tasks: Quiet, Normal, Fast, or only when Gatefold isn't in use.
+- Collection check finds albums damaged by earlier autotagging and restores them.
+
+### Changed
+- Settings reorganized into Interface, Music and System, with shorter labels.
+- Autotagging no longer splits albums, mixes up versions of a song (acoustic, live, remix) or renames artists.
+- Faster start with many playlists.
+
+### Fixed
+- Various bug fixes.
+
+## [2.3.0]
+
+### Added
+- Covers screen: library coverage, pending decisions, weak covers, artist photos and history in one place. Open it from the library toolbar.
+- Settings → Your files: what Gatefold writes to your music, and when (#33).
+- Autotagging writes Album Artists, Original Year, Script and ASIN, like Picard.
+
+### Changed
+- Autotagging re-reads tags from the files before comparing.
+- DSD/SACD files are analyzed one at a time, and never while one is playing.
+
+### Fixed
+- Various bug fixes.
+
+## [2.2.2]
+
+- Many fixes
+
+## [2.2.1]
+
+- **Columns:** move, resize and hide any column of playlists and album pages, built-in ones too; hide the column titles
+- **Output device:** switch it from the Sound button, right-click for a quick menu
+- Play counts without extra components
+- Disc titles in multi-disc albums, in playlists too
+- Cursor follows playback works
+- Autotag picks up where the last check stopped
+- Faster search on big libraries
+- Freezes on big playlists fixed
+- Listening history counts every track, the window minimised too
+- Plus many smaller fixes
+
+## [2.2.0]
+
+- **Smart shuffle:** Gatefold picks the order itself; Up next shows the real next tracks
+- Spectrum analyzer on Now Playing
+- The whole track list of an album you have in part; the missing tracks play from YouTube
+- Find tags in MusicBrainz for an album or the whole library, with review and undo
+- Tag clean-up: junk removed from names and comments
+- Power saving on battery
+- Animation frame rate setting
+- Pick the album's accent from the cover's colours; palette previews when saving
+- Performance optimizations
+- Tags can be written to the playing track
+- Full screen fixes
+- Better album colours
+- Cover fixes; mixes of the day refreshed daily
+- Plus many smaller fixes
+
+## [2.1.0]
+
+- **Equalizer → Headphones:** tuning for your model from 4800+ AutoEq measurements; four styles, strength, kept per output device
+- Tracklist tab on Now Playing
+- Cover glow in each cover's own colours
+- Genres, styles and moods on Now Playing open all their tracks
+- A–Z rail and cover size slider in the Library
+- Genres: sub-genres and renaming in files
+- Tag editor for tracks and albums
+- Artist photos: add, drag in, refresh
+- Five custom palettes; save an album's palette into any of them
+- Album menu everywhere: refresh artwork, foobar2000 Properties
+- Animated covers (cover.gif) and romaji under Japanese lyrics
+- Recently added without Playback Statistics; duets count for each artist
+- Portable foobar2000, touch and pen, full screen on any monitor
+- Settings open over the current screen
+- Français
+- Plus many smaller fixes
+
+## [2.1.0-beta.2] — beta
+
+- Softer cover glow by default; it no longer flickers or disappears
+- Settings always open over the current screen
+- Palette tab fits without scrolling; no sideways scrollbar on Now Playing
+- Picking another lyrics source works
+- The genre list left the sidebar
+
+## [2.1.0-beta.1] — beta
+
+- Tracklist tab on Now Playing
+- Cover glow in each cover's own colours
+- Genres, styles and moods on Now Playing open all their tracks
+- A–Z rail and cover size slider in the Library
+- Genres: sub-genres and renaming in files
+- Tag editor for tracks and albums
+- Artist photos: add, drag in, refresh
+- Five more custom palettes; save an album's palette into any of them
+- Album menu everywhere: refresh artwork, foobar2000 Properties
+- Animated covers (cover.gif) and romaji under Japanese lyrics
+- Recently added without Playback Statistics; duets count for each artist
+- Portable foobar2000, touch and pen, full screen on any monitor
+- Français
+- Plus many smaller fixes
+
+## [2.0.0] — its own component
+
+- **Gatefold is now its own foobar2000 component, foo_gatefold:** no separate host to install, a faster start and a lighter load. From 1.4 it is one button: the update installs the component, switches foobar2000 to it and brings your likes, history, playlists and settings along.
+- **A built-in equalizer:** 10-band graphic or up to 8-band parametric with a draggable curve, presets, A/B and clipping protection, inside foobar2000's DSP chain.
+- **Search that forgives:** typos, the wrong keyboard layout, transliteration, initials and missing letters, with suggestions as you type and pictures for every result.
+- **Complete discographies** from MusicBrainz, with Deezer and Apple Music as fallbacks, kept on disk for offline use.
+- **A light theme** in the spirit of Apple Music, beside the dark one.
+- **Seek bar and spectrum styles:** six looks each, from a classic waveform to a live spectrum.
+- **Volume levelling** by album, smart or by track, with an EBU R128 target, from the Sound button.
+- **Motion:** covers grow into their pages, the menu highlight glides, tracks change with grace (off with the system's «reduce motion»).
+- **Picks up where you left off:** the last song waits in the player at the second you stopped.
+- **Lighter while playing:** the playing indicator, the spectrum and the breathing cover cost a fraction of what they did, Home opens at once when you come back to it.
+- The lyrics button left the screens where lyrics are already shown; T switches lyrics and cover in full screen.
+- **A new look, «Islands»:** the menu, the content and the player float over the colour of the playing album; inside, everything stays as calm as before.
+- **Home:** continue where you stopped, mood mixes, recently added (or a pick of the day), and «Remember» — a year ago these days, favourites you haven't played for a while.
+- **Gatefold's own listening history** (no foo_playcount needed) and **Your year in music**.
+- **Artist page:** your most played tracks, the opening of the Wikipedia article, similar artists, and the discography from MusicBrainz marked yours or not.
+- **About the album** on Now playing: facts from the tags, credits and label from MusicBrainz, the article's opening.
+- **Ctrl+K:** one box for screens, actions, albums, artists and tracks.
+- **Library filters:** genre, decade, quality and mood chips for albums and tracks.
+- **Smart playlists from your own rules**, no query language; mood playlists refresh once a day.
+- **A first-run window** (your music, YouTube, online data, language), a five-item menu, ready-made settings sets, Collection health, «Report a problem».
+- **Update channels:** stable, or beta for the brave.
+- Playlist covers in the menu, a format badge in the player, an accessibility pass.
+- **Interface scale:** «Auto» fits the whole interface to the window — text, covers, gaps and panels grow together on a big screen; or a fixed 90–150 %. The text size of 2.0 is its own, so 1.4 keeps yours after a rollback.
+- **Home fills the window edge to edge:** every row has the same number of columns at any size, the rest waits behind «N more»; tabs «All / Albums / Mixes».
+- **Settings as one page:** sections on the left inside the island, a short explanation under the settings that need one, choices that never break into lines.
+- **Album page:** plays as small bars and DR instead of columns that repeat the same artist and format; on a wide window «In your library» (added, plays, favourite track, dynamics) and more of the artist beside the tracks.
+- **Artist page:** «Your most played» uses foo_playcount until Gatefold's own history has enough.
+- **Queue with covers:** play now, play next or remove an entry (double click, Enter, Delete).
+- **Shuffle and Repeat** as two buttons in the player; a right click opens every playback order and «Stop after current».
+- The menu is Home · Now playing · Playlist · Artists · Library (Queue when it has something); Covers left the menu for Settings → Collection health and Ctrl+K. In «By albums» playlists the album column gives way to the header.
+- **The whole discography on the artist page:** your albums and the rest from MusicBrainz in one grid (yours by default); a release you do not have opens its track list — your tracks play from the disk, the others through YouTube, with the way back to the album and the artist.
+- **An album you have in part** lists the rest of its tracks under yours, playing through YouTube.
+- **Smart playlists with several genres at once** (Thrash Metal + Death Metal), exactly these or with their sub-genres; the same for genres heard by the sound analysis.
+- **Names:** imported playlists are named after what is in them (Artist — Album), foobar2000's queue playlist stays out of the menu, «Artist featuring X» stays with the artist's album, an album added to the queue keeps its order.
+- **Mood mixes** open the same playlist again instead of a second one of the same name, and are never left empty by a refresh.
+- MusicBrainz that did not answer is no longer «discography not found» (with «Try again»); album add dates are kept between starts (a faster start on big libraries).
+- The interface styles of the fun mode (Toon, 16-bit, Melodic death) are not part of 2.0 for now.
 
 ## [1.4.6] — music in archives, fresh mood playlists
 
@@ -61,7 +239,7 @@ All notable changes are listed here. Versions follow [Semantic Versioning](https
 
 **Your colours.** «Colours…» on an album page: pick the accent from the cover's own colours or any colour, and the background tint if you like; the album shows them on its page and the whole interface takes them while it plays. **«Custom»** joins the fixed themes in Settings → Look: your background and two accents, with export and import as a small file. Whatever you pick, text keeps its contrast, and an accent that would vanish on the background is moved just enough to be seen — the sheet says when.
 
-**Sound.** A new button in the player bar opens your DSP presets (Headphones, Speakers, Night…) for one-click switching, shows the chain playing now (lit while one is active), and opens foobar2000's own equalizer and DSP Manager. An equalizer drawn in the theme needs foo_ui_webview2 to expose DSP settings; the request is written up in `docs/upstream/dsp-config-request.md`.
+**Sound.** A new button in the player bar opens your DSP presets (Headphones, Speakers, Night…) for one-click switching, shows the chain playing now (lit while one is active), and opens foobar2000's own equalizer and DSP Manager. An equalizer drawn in the theme needs the component to expose DSP settings; the request is written up in `docs/upstream/dsp-config-request.md`.
 
 **The radio keeps to the seed's music.** Real radios still let in about one stranger in five (anime and K-pop songs, prog bands, the same famous names on every radio), and played the seed's artist and single albums too often. Now:
 
@@ -121,7 +299,7 @@ All notable changes are listed here. Versions follow [Semantic Versioning](https
 
 ## [1.1.1] — hotfix
 
-**Synced lyrics no longer run ahead of the song.** The position came from foo_ui_webview2's once-a-second time event, which is meant for a clock display: whole seconds, no timestamp, and it can run ahead of what you hear. Lyrics, the seek bar, the Canvas, the mini player and the seekbar panel now follow the ~10 Hz latency-compensated position (`playback:timeHighRes`, with its timestamp), ignore the stale sample that can follow a seek, and catch up at once when the window is shown again.
+**Synced lyrics no longer run ahead of the song.** The position came from the component's once-a-second time event, which is meant for a clock display: whole seconds, no timestamp, and it can run ahead of what you hear. Lyrics, the seek bar, the Canvas, the mini player and the seekbar panel now follow the ~10 Hz latency-compensated position (`playback:timeHighRes`, with its timestamp), ignore the stale sample that can follow a seek, and catch up at once when the window is shown again.
 
 **Genre names keep their abbreviations** — AOR, EDM, IDM, R&B, UK Garage, NWOBHM instead of «Aor», «Edm», «R&b».
 
@@ -139,9 +317,9 @@ All notable changes are listed here. Versions follow [Semantic Versioning](https
 
 ## [1.0.0] — first public release
 
-Gatefold turns foobar2000 (2.x, 64-bit) into a full-window player on foo_ui_webview2 whose colours come from the cover of the playing album.
+Gatefold turns foobar2000 (2.x, 64-bit) into a full-window player whose colours come from the cover of the playing album.
 
-**Install** — one installer sets up foobar2000, foo_ui_webview2, the WebView2 Runtime and the theme, adds Gatefold shortcuts and makes Webview2 UI foobar2000's interface: foobar2000 opens straight in Gatefold (the previous configuration is backed up). Updates come later in one click, checksum-verified, with «Restore previous version».
+**Install** — one installer sets up foobar2000, the component, the runtime it needs and the theme, adds Gatefold shortcuts and makes Gatefold foobar2000's interface: foobar2000 opens straight in Gatefold (the previous configuration is backed up). Updates come later in one click, checksum-verified, with «Restore previous version».
 
 **Looks** — album-driven colour (or fixed Dark / Light / Grey), text size 13–20 px, animations at the monitor's refresh rate; Now playing with a breathing cover, spectrum, format badges and synced lyrics; full-screen Canvas, also on a second monitor; a mini player; taskbar buttons, progress and an optional tray icon.
 
