@@ -10,6 +10,7 @@ The foo_gatefold component:
 | pfc | Peter Pawlowski | zlib-style |
 | JSON for Modern C++ | Niels Lohmann | MIT |
 | Microsoft Edge WebView2 SDK (static loader) | Microsoft Corporation | BSD-3-Clause-style |
+| Signalsmith Stretch, Signalsmith Linear | Geraint Luff / Signalsmith Audio | MIT |
 
 The interface:
 

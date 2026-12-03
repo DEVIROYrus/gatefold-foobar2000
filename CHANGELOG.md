@@ -2,6 +2,18 @@
 
 All notable changes are listed here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [2.4.2]
+
+### Added
+- Playback speed with varispeed and time-stretch modes.
+- Dynamic range meter with a DR report.
+
+### Changed
+- Big libraries load several times faster.
+
+### Fixed
+- Various bug fixes.
+
 ## [2.4.1]
 
 ### Added
