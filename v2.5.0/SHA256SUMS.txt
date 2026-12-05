@@ -1,0 +1,3 @@
+65f7e91a48c18109b6d0af99efcd187805f459f2135bb3837b4e8e9dd99246c7  Gatefold-Setup-2.5.0.exe
+dc2f3885dd467edb2d06775350c0cfeee896fd7f11e9ec8d507d40e76dcefb11  foo_gatefold-2.5.0.fb2k-component
+fab534ff333590114f58883126108af997f1daae7762c33b839d52f96ad03fbc  gatefold-theme-2.5.0.zip
