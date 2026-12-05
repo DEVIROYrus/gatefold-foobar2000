@@ -2,6 +2,19 @@
 
 All notable changes are listed here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+## [2.5.0]
+
+### Added
+- Lyrics translation under each line, with your own AI key.
+- Release-type tabs on the artist page, offline too, with compilations.
+- Last.fm scrobbling and play counts, with your own API key.
+- «Play next» and tidier context menus.
+
+### Fixed
+- Various bug fixes.
+
 ## [2.4.3]
 
 ### Added

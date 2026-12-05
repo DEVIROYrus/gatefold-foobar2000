@@ -39,13 +39,13 @@
 - Smart search that forgives typos
 - Built-in graphic and parametric equalizer, with tuning for 4800+ headphone models
 - Volume levelling to EBU R128
-- Synced lyrics
+- Synced lyrics, with an AI translation under each line
 - Mixes of the day by how your music sounds
 - Smart playlists without a query language
-- Listening history and «Your year in music»
+- Listening history and «Your year in music», with Last.fm scrobbling and play counts
 - Dark and light themes
 - Full screen, mini player, tray and taskbar controls
-- English, Русский, Deutsch, Español, 中文
+- English, Русский, Deutsch, Español, Français, 中文
 - Opens in under a second, light on CPU
 - Free, no account, no telemetry
 
@@ -88,7 +88,7 @@
 | Windows | 10 or 11, 64-bit |
 | foobar2000 | 2.x, 64-bit |
 | WebView2 Runtime | built into Windows 11; Windows 10 gets it from Microsoft Edge |
-| Optional | `foo_playcount` (play statistics), `foo_dr_meter` (DR badge) |
+| Optional | `foo_playcount` (play counts from foobar2000) |
 
 </details>
 
@@ -104,8 +104,14 @@ Every network request belongs to a feature you can see and switch off, and all o
 | Discographies | MusicBrainz, then Deezer and Apple Music if needed | An artist's page (can be turned off) |
 | Radio and «Similar» | Deezer, MusicBrainz, ListenBrainz | Only when you start one |
 | Lyrics | LRCLIB | Tracks without lyrics in tags or files |
+| Lyrics translation | Google Gemini, OpenAI or OpenRouter, with your own key | Only when you turn it on |
+| Play counts | Last.fm (your scrobbles), with your own API key | Only when you give a key and a user name |
+| Scrobbling | Last.fm (what you play), with your own API key | Only when you connect your account and turn it on |
 | YouTube | youtube-nocookie.com | Only on the YouTube screen |
 | Updates | api.github.com, github.com | Every 12 hours (can be turned off) |
+| Headphone EQ profiles | this repository (via jsDelivr or GitHub) | When you pick your headphones |
+| Romaji dictionary | jsDelivr or unpkg | Once, when you turn romaji on |
+| Autotags | MusicBrainz, AcoustID | Only when you check an album's tags |
 | Sound analysis | this repository | Once, when you turn it on. The analysis itself never leaves your PC |
 
 **Optional unofficial sources, off by default:** lyrics from Musixmatch, NetEase, QQ Music and Kugou, and a keyless YouTube search. They use private interfaces, may break at any time and may go against those services' terms. Lyrics and covers are for personal use only.
@@ -124,6 +130,7 @@ Every network request belongs to a feature you can see and switch off, and all o
 | Ctrl+K | Search everything: screens, commands, albums, artists, tracks |
 | L | Like |
 | Alt+1…8 | Switch screens |
+| Alt+← / → | Back / forward |
 | F11 · F | Full screen · Canvas |
 | Ctrl+P | foobar2000 Preferences |
 
