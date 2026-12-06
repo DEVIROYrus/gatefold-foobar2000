@@ -4,6 +4,23 @@ All notable changes are listed here. Versions follow [Semantic Versioning](https
 
 ## [Unreleased]
 
+## [2.5.1]
+
+### Added
+- Find in the playlist, and type to find in lists.
+- TTML lyrics, and translations kept in lyrics files.
+- Fonts of your own, from the ones installed.
+- A translation button in the Canvas.
+- Backup lyrics sources, and lyrics.ovh.
+- The queue page shows what plays next.
+- Home's now-playing card plays, pauses and skips.
+
+### Changed
+- Gatefold opens much faster.
+
+### Fixed
+- Various bug fixes.
+
 ## [2.5.0]
 
 ### Added

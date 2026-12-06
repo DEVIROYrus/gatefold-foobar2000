@@ -103,7 +103,7 @@ Every network request belongs to a feature you can see and switch off, and all o
 | Artist photos and biographies | Deezer, MusicBrainz, Wikidata, Wikipedia | The Artists screen (can be turned off) |
 | Discographies | MusicBrainz, then Deezer and Apple Music if needed | An artist's page (can be turned off) |
 | Radio and «Similar» | Deezer, MusicBrainz, ListenBrainz | Only when you start one |
-| Lyrics | LRCLIB | Tracks without lyrics in tags or files |
+| Lyrics | LRCLIB; if it has no timed lyrics, the backup sources: Musixmatch, NetEase, QQ Music, Kugou, then lyrics.ovh | Tracks without lyrics in tags or files (backup sources can be turned off) |
 | Lyrics translation | Google Gemini, OpenAI or OpenRouter, with your own key | Only when you turn it on |
 | Play counts | Last.fm (your scrobbles), with your own API key | Only when you give a key and a user name |
 | Scrobbling | Last.fm (what you play), with your own API key | Only when you connect your account and turn it on |
@@ -114,7 +114,7 @@ Every network request belongs to a feature you can see and switch off, and all o
 | Autotags | MusicBrainz, AcoustID | Only when you check an album's tags |
 | Sound analysis | this repository | Once, when you turn it on. The analysis itself never leaves your PC |
 
-**Optional unofficial sources, off by default:** lyrics from Musixmatch, NetEase, QQ Music and Kugou, and a keyless YouTube search. They use private interfaces, may break at any time and may go against those services' terms. Lyrics and covers are for personal use only.
+**Unofficial sources:** lyrics from Musixmatch, NetEase, QQ Music and Kugou (only as backup sources, unless you turn them on), and a keyless YouTube search (off by default). They use private interfaces, may break at any time and may go against those services' terms. Lyrics and covers are for personal use only.
 
 </details>
 
