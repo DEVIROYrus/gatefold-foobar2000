@@ -4,6 +4,17 @@ All notable changes are listed here. Versions follow [Semantic Versioning](https
 
 ## [Unreleased]
 
+## [2.5.2]
+
+### Added
+- Albums or folders in the sidebar instead of playlists.
+
+### Changed
+- Gatefold starts even faster.
+
+### Fixed
+- Various bug fixes.
+
 ## [2.5.1]
 
 ### Added
