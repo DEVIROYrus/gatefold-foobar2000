@@ -264,7 +264,7 @@ All notable changes are listed here. Versions follow [Semantic Versioning](https
 - Motion between screens.
 - The last song waits where you stopped.
 - New Home with mixes and memories.
-- Gatefold's own listening history, and Your year in music.
+- Gatefold's own listening history.
 - Richer artist and album pages.
 - Ctrl+K for screens, actions and music.
 - Library filters.
