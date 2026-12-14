@@ -4,6 +4,63 @@ All notable changes are listed here. Versions follow [Semantic Versioning](https
 
 ## [Unreleased]
 
+## [2.6.1]
+
+### Added
+- Interface in Japanese, Traditional Chinese and Brazilian Portuguese.
+- Lyrics translated into Latin American Spanish.
+- Click a word in word-timed lyrics to jump to it.
+
+### Changed
+- The mini player's expand button goes back to the full window.
+- The import bar hides by itself.
+- Lyrics search by hand forgives typos and a missing artist.
+- Sort explains that an autoplaylist keeps foobar2000's order.
+- Albums in the collapsed sidebar open in a panel beside it.
+- Lyrics found before word timing are looked up once more word by word.
+- The word being sung fills as it is sung.
+- Stop with a right click on Play in the mini player too.
+
+### Fixed
+- Various bug fixes.
+
+## [2.6.0]
+
+### Added
+- Undo and redo for playlist edits.
+- Sorting a playlist by artist, album, title, year or folder.
+- Stop with a right click on Play.
+- Lyrics found by an artist and title you type.
+- Its own lyrics file for every CUE track.
+- More search results on request.
+
+### Changed
+- The queue page shows what follows from the playlist, a hundred tracks at a time.
+- Files dropped on a playlist's page go straight into it.
+- The last screen at start opens the same artist, album or playlist.
+- Chinese names sort in pinyin order.
+- ReplayGain values are written in one step and checked afterwards.
+- Liked songs are moved to new paths only when the old file is gone.
+- Saving lyrics by hand offers to save every found text the same way.
+- Last.fm keeps unsent plays while the service has trouble.
+
+### Fixed
+- Various bug fixes.
+
+## [2.5.3]
+
+### Added
+- About Gatefold in the main menu.
+- LRC.RED lyrics, with an optional word-by-word mode.
+- Discographies filled in from Deezer where MusicBrainz has gaps.
+
+### Changed
+- The queue shows the playing track and everything that comes next.
+- Home's playing card shows the place in the playlist and more of what comes next, and plays it on a click.
+
+### Fixed
+- Various bug fixes.
+
 ## [2.5.2]
 
 ### Added

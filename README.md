@@ -45,7 +45,7 @@
 - Listening history and «Your year in music», with Last.fm scrobbling and play counts
 - Dark and light themes
 - Full screen, mini player, tray and taskbar controls
-- English, Русский, Deutsch, Español, Français, 中文
+- English, Русский, Deutsch, Español, Français, Português (Brasil), 日本語, 简体中文, 繁體中文
 - Opens in under a second, light on CPU
 - Free, no account, no telemetry
 
