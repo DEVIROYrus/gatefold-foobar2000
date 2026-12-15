@@ -4,6 +4,23 @@ All notable changes are listed here. Versions follow [Semantic Versioning](https
 
 ## [Unreleased]
 
+## [2.6.2]
+
+### Added
+- Playlists can have a cover of their own.
+- Delete and F2 work on playlists in the sidebar.
+- Format and bitrate columns can be turned on for album pages.
+
+### Changed
+- New icons.
+- Smoother movement across the interface.
+- Liked offers to undo many tracks added from outside Gatefold.
+- Clicking an album header in a playlist selects its tracks.
+- Album tiles show the album artist.
+
+### Fixed
+- Various bug fixes.
+
 ## [2.6.1]
 
 ### Added
