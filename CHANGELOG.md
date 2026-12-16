@@ -4,6 +4,24 @@ All notable changes are listed here. Versions follow [Semantic Versioning](https
 
 ## [Unreleased]
 
+## [2.6.3]
+
+### Added
+- Deleting a track's file from its menu.
+- Your playlists on Home.
+- Albums of the day on Home.
+- Exclusive mode marked in the output device list.
+
+### Changed
+- Smart playlists kept up to date by Gatefold itself.
+- The whole playing playlist on the queue page.
+- Artist pages open at once.
+- Faster start and less work in the background.
+- Clearer wording in every language and in the installer.
+
+### Fixed
+- Various bug fixes.
+
 ## [2.6.2]
 
 ### Added
@@ -194,7 +212,7 @@ All notable changes are listed here. Versions follow [Semantic Versioning](https
 
 ### Changed
 - Autotagging reads the tags from the files again before comparing.
-- DSD and SACD files are analysed one at a time, never during playback.
+- DSD and SACD files are analyzed one at a time, never during playback.
 
 ### Fixed
 - Various bug fixes.
@@ -215,7 +233,7 @@ All notable changes are listed here. Versions follow [Semantic Versioning](https
 ### Changed
 - Autotagging continues where the last check stopped.
 - Faster search in big libraries.
-- Listening history counts every track, with the window minimised too.
+- Listening history counts every track, with the window minimized too.
 
 ### Fixed
 - Various bug fixes.
@@ -230,12 +248,12 @@ All notable changes are listed here. Versions follow [Semantic Versioning](https
 - Tag clean-up.
 - Power saving on battery.
 - Animation frame rate setting.
-- Album accent picked from the cover's colours.
+- Album accent picked from the cover's colors.
 - Tags written to the playing track.
 
 ### Changed
 - Faster and lighter overall.
-- Better album colours.
+- Better album colors.
 - Mixes of the day refresh daily.
 
 ### Fixed
@@ -246,7 +264,7 @@ All notable changes are listed here. Versions follow [Semantic Versioning](https
 ### Added
 - Headphone tuning from AutoEq measurements.
 - Tracklist tab on Now Playing.
-- Cover glow in each cover's own colours.
+- Cover glow in each cover's own colors.
 - Genres, styles and moods that open their tracks.
 - A–Z rail and cover size slider in the library.
 - Sub-genres, and genre renaming in files.
@@ -281,7 +299,7 @@ All notable changes are listed here. Versions follow [Semantic Versioning](https
 
 ### Added
 - Tracklist tab on Now Playing.
-- Cover glow in each cover's own colours.
+- Cover glow in each cover's own colors.
 - Genres, styles and moods that open their tracks.
 - A–Z rail and cover size slider in the library.
 - Sub-genres, and genre renaming in files.
@@ -349,7 +367,7 @@ All notable changes are listed here. Versions follow [Semantic Versioning](https
 - Queue with covers.
 
 ### Changed
-- New look in the colours of the playing album.
+- New look in the colors of the playing album.
 - Opens in under a second and stays light while playing.
 - Settings on one page.
 - A shorter menu.
@@ -418,7 +436,7 @@ All notable changes are listed here. Versions follow [Semantic Versioning](https
 - Cover path rules.
 - Editions as albums of their own.
 - Several artists in one name.
-- Your own album colours, and a custom theme.
+- Your own album colors, and a custom theme.
 - Sound button with DSP presets.
 
 ### Changed
@@ -467,7 +485,7 @@ All notable changes are listed here. Versions follow [Semantic Versioning](https
 ## [1.0.0]
 
 ### Added
-- Full-window player in the colours of the playing album.
+- Full-window player in the colors of the playing album.
 - One installer for foobar2000 and Gatefold.
 - Synced lyrics, Canvas and mini player.
 - Playlists with real editing.

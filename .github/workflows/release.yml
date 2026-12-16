@@ -1,16 +1,12 @@
-# Gatefold 2.x releases. The files are built and checked on the maintainer's machine (foo_gatefold is not built
-# here): they arrive on the branch `release-files` in a folder named after the tag (v2.0.1/: the installer, the
-# component, the theme archive, SHA256SUMS.txt, release-notes.md). Pushing the tag publishes them as the
-# repository's latest release (what the in-app update reads), then the branch's folder is no longer needed.
-# A tag with a hyphen (v2.1.0-beta.1) is published as a pre-release, for the beta channel only.
+# Publishes a release from the files in release-files/v<version>.
 name: Release
 on:
   push:
     tags: ['v2.*', 'v3.*']
-  workflow_dispatch:   # by hand: Actions → Release → Run workflow, with the version (2.0.1); the tag is made on main
+  workflow_dispatch:
     inputs:
       version:
-        description: 'Version to publish (a folder v<version> on the branch release-files)'
+        description: 'Version'
         required: true
 permissions:
   contents: write
@@ -39,8 +35,6 @@ jobs:
           target_commitish: ${{ github.sha }}
           name: Gatefold ${{ env.V }}
           body_path: files/${{ env.TAG }}/release-notes.md
-          # a version with a hyphen (2.1.0-beta.1) is a pre-release: /releases/latest — the page people are sent to
-          # and the stable channel's update check — stays on the last stable version; the beta channel sees it
           prerelease: ${{ contains(env.TAG, '-') }}
           make_latest: ${{ contains(env.TAG, '-') && 'false' || 'true' }}
           files: |

@@ -4,15 +4,11 @@
 
 <h1 align="center">Gatefold</h1>
 
-<p align="center">A modern, full-featured interface for foobar2000 that takes on the colours of the album you're playing.</p>
+<p align="center">An interface for foobar2000 in the colors of the album that is playing.</p>
 
 <p align="center">
   <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/DEVIROYrus/gatefold-foobar2000?style=flat-square&color=e5484d&label=version" alt="Latest version"></a>
   <a href="../../releases"><img src="https://img.shields.io/github/downloads/DEVIROYrus/gatefold-foobar2000/total?style=flat-square&color=7c5cff&label=downloads" alt="Downloads"></a>
-  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3b82f6?style=flat-square" alt="Windows 10 and 11">
-  <img src="https://img.shields.io/badge/foobar2000-2.x%20x64-8b5cf6?style=flat-square" alt="foobar2000 2.x, 64-bit">
-  <img src="https://img.shields.io/badge/price-free-22c55e?style=flat-square" alt="Free">
-  <img src="https://img.shields.io/badge/languages-EN%20%C2%B7%20RU%20%C2%B7%20DE%20%C2%B7%20ES%20%C2%B7%20FR%20%C2%B7%20ZH-64748b?style=flat-square" alt="English, Russian, German, Spanish, French, Chinese">
 </p>
 
 <p align="center">
@@ -20,7 +16,7 @@
 </p>
 
 <p align="center">
-  <sub><a href="#-highlights">Highlights</a> · <a href="#-install">Install</a> · <a href="README.ru.md">Читать по-русски</a></sub>
+  <sub><a href="#features">Features</a> · <a href="#install">Install</a> · <a href="README.ru.md">Читать по-русски</a></sub>
 </p>
 
 <br>
@@ -28,28 +24,27 @@
 <p align="center">
   <a href="docs/media/demo.mp4"><img src="docs/media/demo.webp" width="100%" alt="Gatefold in motion"></a>
 </p>
-<p align="center"><sub>▶ Click for the full video</sub></p>
 
-## ✨ Highlights
+## Features
 
 - Native foobar2000 component
-- The interface takes on the colours of the playing album
+- Colors taken from the playing album
 - Full artist discographies
 - Any album playable via YouTube
-- Smart search that forgives typos
+- Search that handles typos
 - Built-in graphic and parametric equalizer, with tuning for 4800+ headphone models
-- Volume levelling to EBU R128
+- Volume normalization to EBU R128
 - Synced lyrics, with an AI translation under each line
 - Mixes of the day by how your music sounds
 - Smart playlists without a query language
-- Listening history and «Your year in music», with Last.fm scrobbling and play counts
+- Listening history and a yearly summary, Last.fm scrobbling and play counts
 - Dark and light themes
 - Full screen, mini player, tray and taskbar controls
 - English, Русский, Deutsch, Español, Français, Português (Brasil), 日本語, 简体中文, 繁體中文
-- Opens in under a second, light on CPU
+- Starts in under a second
 - Free, no account, no telemetry
 
-## 🖼 Screenshots
+## Screenshots
 
 <table>
 <tr>
@@ -70,7 +65,7 @@
 </tr>
 </table>
 
-## 📥 Install
+## Install
 
 **Installer (recommended):** download `Gatefold-Setup` from the [latest release](../../releases/latest) and run it. It installs foobar2000 too if you don't have it, and foobar2000 opens straight in Gatefold.
 
@@ -102,7 +97,7 @@ Every network request belongs to a feature you can see and switch off, and all o
 | Cover art | iTunes, Deezer, MusicBrainz / Cover Art Archive | Albums without art (can be turned off) |
 | Artist photos and biographies | Deezer, MusicBrainz, Wikidata, Wikipedia | The Artists screen (can be turned off) |
 | Discographies | MusicBrainz, then Deezer and Apple Music if needed | An artist's page (can be turned off) |
-| Radio and «Similar» | Deezer, MusicBrainz, ListenBrainz | Only when you start one |
+| Radio and “Similar” | Deezer, MusicBrainz, ListenBrainz | Only when you start one |
 | Lyrics | LRCLIB; if it has no timed lyrics, the backup sources: Musixmatch, NetEase, QQ Music, Kugou, then lyrics.ovh | Tracks without lyrics in tags or files (backup sources can be turned off) |
 | Lyrics translation | Google Gemini, OpenAI or OpenRouter, with your own key | Only when you turn it on |
 | Play counts | Last.fm (your scrobbles), with your own API key | Only when you give a key and a user name |
@@ -147,4 +142,3 @@ foobar2000 is freeware by Peter Pawłowski. Gatefold is an independent project, 
 
 </details>
 
-<p align="center"><br><img src="docs/media/logo.svg" width="36" alt=""><br><sub>Made for people who still have a music library.</sub></p>
