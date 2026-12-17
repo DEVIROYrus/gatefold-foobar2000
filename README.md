@@ -35,6 +35,7 @@
 - Built-in graphic and parametric equalizer, with tuning for 4800+ headphone models
 - Volume normalization to EBU R128
 - Synced lyrics, with an AI translation under each line
+- Sound quality under every title: Hi-Res, lossless or bitrate
 - Mixes of the day by how your music sounds
 - Smart playlists without a query language
 - Listening history and a yearly summary, Last.fm scrobbling and play counts

@@ -4,6 +4,22 @@ All notable changes are listed here. Versions follow [Semantic Versioning](https
 
 ## [Unreleased]
 
+## [2.6.4]
+
+### Added
+- The sound quality under the title of an album and of the playing track.
+- The Canvas opens the way it was used last.
+
+### Changed
+- A calmer line of facts under titles, without boxes.
+- Scrollbars that show only while scrolling.
+- A cleaner light theme.
+- Word-by-word lyrics found more often.
+- The installer updates the foobar2000 that is running.
+
+### Fixed
+- Various bug fixes.
+
 ## [2.6.3]
 
 ### Added
