@@ -2,6 +2,31 @@
 
 All notable changes are listed here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [2.7.1]
+
+### Added
+- Sort a playlist by date added.
+- Switches for the albums and years under artists, and for the plays on the album page.
+
+### Changed
+- Colors change together with the song.
+- Colors are read from the cover in more detail and match it better: gold stays gold, night stays blue, nothing goes brown.
+- The light theme has brighter accents and white lists.
+- Pages, menus, lyrics and Settings open faster.
+- The Playlist page opens on the playlist you left it on.
+- Songs with no album show their own cover.
+- “Recently added” works without Playback Statistics.
+- Missing covers are found for more albums.
+- The library menu says “By album artist”, as it sorts.
+- Covers are as sharp as the screen allows, on 4K too, and follow the window to another monitor.
+- Long artist and album names take two lines.
+- Lyrics already in your language are not sent to be translated.
+- Playlists of moved files keep their covers.
+- Gatefold’s own windows fit a small window and can be used from the keyboard.
+- An empty library offers to add music on every page.
+- The album page no longer offers sound analysis or shows empty play bars.
+- Taskbar buttons can be seen on a light taskbar.
+
 ## [2.7.0]
 
 ### Added
