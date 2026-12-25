@@ -1,0 +1,3 @@
+3d98ce2b78b01eb594b233f3dad58134aac26773203dbc1bc2f72d3889b63480  Gatefold-Setup-2.8.0.exe
+10ed1bbccf256457ff97b8b67bdb95cd556dbe938ee85e0b4b9b6ab327dc72b5  foo_gatefold-2.8.0.fb2k-component
+be3b02e9c0f8cee08dc90ac8a2974eaaa1deb1d91b7eecb614ad9e0a0e664514  gatefold-theme-2.8.0.zip
