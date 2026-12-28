@@ -2,6 +2,40 @@
 
 All notable changes are listed here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [2.9.0]
+
+### Added
+- The interface is arranged right on the screen, where buttons and blocks can be hidden and moved.
+- The playing song can stay beside any page with its cover and lyrics.
+- Columns of genres, artists and albums over the tracks of the library.
+- The player can be at the top of the window.
+- The rows of the lists can stand closer.
+- Single playlists can be hidden from the sidebar.
+- The menus of foobar2000 are in the language of the interface.
+- Every chapter of an audiobook has lyrics of its own.
+- .lrc files can follow name patterns of your own.
+- On Home the artist, the album and the place in the playlist lead to their pages.
+- The last song in the player after the start can be turned off.
+
+### Changed
+- What is turned off or hidden is not loaded and takes no work.
+- Settings open faster.
+- The side panels open and close smoothly.
+- In the player the album has a line of its own when it does not fit beside the artist.
+- The volume slider is longer in windows of every size.
+- What is arranged on the screen is not repeated in Settings.
+
+### Fixed
+- Lyrics in MP3 tags are read.
+- The library shuffled again has a new order with no song twice in the queue.
+- Exclusive and shared outputs of one device have their own names.
+- The heads of the pages and Settings fit beside an open side panel.
+- The tools over the lyrics fit in a narrow window.
+- Mono and multichannel files are marked as such.
+- In the Canvas the rest of the word being sung has the color of the words after it.
+- A genre spelled two ways is named once.
+- Tracks as the first page show how many tracks there are.
+
 ## [2.8.0]
 
 ### Added
