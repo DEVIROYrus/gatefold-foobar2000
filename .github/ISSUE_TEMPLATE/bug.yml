@@ -13,7 +13,7 @@ body:
     attributes:
       label: Versions / Версии
       description: "Gatefold → About → Report a problem copies them all, with the settings that matter. / Gatefold → О программе → «Сообщить о проблеме» копирует всё сразу."
-      placeholder: Gatefold 2.9.0 · foobar2000 2.26.1 · Windows 11 24H2
+      placeholder: Gatefold 2.9.1 · foobar2000 2.26.1 · Windows 11 24H2
     validations: { required: true }
   - type: textarea
     id: console

@@ -2,6 +2,30 @@
 
 All notable changes are listed here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [2.9.1]
+
+### Added
+- Favorite artists with a heart on their pages and a section in the sidebar.
+- The blocks of the sidebar, the playlists and the buttons of every row can be put in another order while the interface is arranged.
+- The settings window can be moved aside and resized, and it keeps its place.
+- Albums, EPs, singles and compilations stand apart on the artist page.
+- The release type can be changed in the menu of an album.
+- Square, soft or round corners of the covers.
+- The lyrics from the file can be chosen again after a search.
+- The format in the player bar and the line under an album in a playlist can be hidden.
+
+### Changed
+- The format is written the same way everywhere, with units in the language of the interface.
+- Rows selected side by side look like one block.
+- The playing playlist is marked in the narrow sidebar.
+
+### Fixed
+- Colors chosen in Settings show at once in the open mini player and the Canvas.
+- The mini player has no tint of its own in a plain theme.
+- Records with the same name are not mixed into one album.
+- A press on a large cover that is closing no longer ends in an error.
+- The mark of the open page stays beside it after items of the menu were hidden.
+
 ## [2.9.0]
 
 ### Added
